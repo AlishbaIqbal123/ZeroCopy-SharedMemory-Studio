@@ -1,0 +1,82 @@
+{
+  "timestamp": "2026-12-20 13:47:05",
+  "workload": "image_batch",
+  "shape": [
+    1365,
+    256,
+    256,
+    3
+  ],
+  "dtype_str": "|u1",
+  "total_items": 1365,
+  "buffer_gb": 0.4999,
+  "intensity": 2,
+  "physical_cores": 4,
+  "logical_cores": 8,
+  "total_ram_gb": 11.77,
+  "platform_info": "Windows 11 | Python 3.14.8",
+  "t1_sec": 25.0741,
+  "max_speedup": 2.0713,
+  "points": [
+    {
+      "cores": 1,
+      "elapsed_sec": 25.074102099999436,
+      "pool_init_sec": 1.765207400007057,
+      "total_wall_sec": 26.839309500006493,
+      "speedup": 1.0,
+      "efficiency": 1.0,
+      "efficiency_pct": 100.0,
+      "throughput_items_per_sec": 54.43863930026953,
+      "bandwidth_gb_per_sec": 0.019936025134376048,
+      "ipc_metadata_bytes": 467,
+      "buffer_bytes_total": 536739840,
+      "peak_ram_gb": 9.485092163085938,
+      "amdahl_serial_fraction": 0.0
+    },
+    {
+      "cores": 2,
+      "elapsed_sec": 18.187387999998464,
+      "pool_init_sec": 2.1157386999984737,
+      "total_wall_sec": 20.303126699996938,
+      "speedup": 1.378653278854641,
+      "efficiency": 0.6893266394273205,
+      "efficiency_pct": 68.93266394273205,
+      "throughput_items_per_sec": 75.0520085677017,
+      "bandwidth_gb_per_sec": 0.027484866418836077,
+      "ipc_metadata_bytes": 935,
+      "buffer_bytes_total": 536739840,
+      "peak_ram_gb": 9.493122100830078,
+      "amdahl_serial_fraction": 0.4506910698109403
+    },
+    {
+      "cores": 4,
+      "elapsed_sec": 13.386190900004294,
+      "pool_init_sec": 4.535952300000645,
+      "total_wall_sec": 17.92214320000494,
+      "speedup": 1.8731319676601499,
+      "efficiency": 0.46828299191503747,
+      "efficiency_pct": 46.828299191503746,
+      "throughput_items_per_sec": 101.97075554925503,
+      "bandwidth_gb_per_sec": 0.03734280598727601,
+      "ipc_metadata_bytes": 1869,
+      "buffer_bytes_total": 536739840,
+      "peak_ram_gb": 9.597030639648438,
+      "amdahl_serial_fraction": 0.37848695287900763
+    },
+    {
+      "cores": 8,
+      "elapsed_sec": 12.105261400000018,
+      "pool_init_sec": 6.614174399997864,
+      "total_wall_sec": 18.719435799997882,
+      "speedup": 2.071339169924856,
+      "efficiency": 0.258917396240607,
+      "efficiency_pct": 25.8917396240607,
+      "throughput_items_per_sec": 112.76088594005893,
+      "bandwidth_gb_per_sec": 0.04129426975343955,
+      "ipc_metadata_bytes": 3739,
+      "buffer_bytes_total": 536739840,
+      "peak_ram_gb": 9.929275512695312,
+      "amdahl_serial_fraction": 0.4088908081549569
+    }
+  ]
+}
