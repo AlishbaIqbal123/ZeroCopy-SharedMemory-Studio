@@ -2,6 +2,11 @@
 
 A modern Python desktop application (**PyQt6 + `multiprocessing.shared_memory` + `multiprocessing.Pool` + `psutil` + `matplotlib`**) demonstrating **zero-copy in-memory parallel processing**, **GIL-bypassing multi-core scheduling**, **live hardware telemetry**, and **automated Speedup ($S = T_1 / T_p$) & Parallel Efficiency ($E = S / p$) benchmarking**.
 
+> **Direct Windows Download (No Python Required):**
+> - [**Download `ZeroCopy_RAM_Processor.exe`** (Desktop GUI, 64.6 MB)](https://github.com/AlishbaIqbal123/ZeroCopy-SharedMemory-Studio/raw/main/dist/ZeroCopy_RAM_Processor/ZeroCopy_RAM_Processor.exe)
+> - [**Download `ZeroCopy_Benchmark_CLI.exe`** (CLI Runner, 64.6 MB)](https://github.com/AlishbaIqbal123/ZeroCopy-SharedMemory-Studio/raw/main/dist/ZeroCopy_RAM_Processor/ZeroCopy_Benchmark_CLI.exe)
+> - Browse folder: [`dist/ZeroCopy_RAM_Processor/`](dist/ZeroCopy_RAM_Processor/)
+
 ---
 
 ## Live Demo & UI Walkthrough
@@ -97,7 +102,9 @@ ZeroCopy_RAM_Processor/
 │   ├── benchmark_summary.csv        # Tabular results for spreadsheets/reports
 │   └── speedup_curves.png           # High-DPI Matplotlib Execution Time / Speedup / Efficiency figure
 ├── screenshots/                     # Captured GUI screenshots & execution_demo.gif
+├── dist/ZeroCopy_RAM_Processor/     # Standalone Windows .exe binaries (GUI & CLI)
 ├── tools/
+│   ├── build_exe.py                 # PyInstaller build script for standalone .exe files
 │   └── capture_media.py             # Reproducible offscreen GUI screenshot & GIF generator
 └── tests/
     └── test_engine_and_benchmark.py # Automated pytest suite (6 tests)
@@ -113,9 +120,10 @@ ZeroCopy_RAM_Processor/
 
 ### Option A: Portable Windows Executables (No Python Needed)
 
-Pre-built standalone Windows executables are generated in `dist/ZeroCopy_RAM_Processor/`:
-- **`ZeroCopy_RAM_Processor.exe`** — Double-click to open the Desktop GUI (no terminal window).
-- **`ZeroCopy_Benchmark_CLI.exe`** — Optional command-line benchmark runner.
+Pre-built standalone Windows executables are included in [`dist/ZeroCopy_RAM_Processor/`](dist/ZeroCopy_RAM_Processor/):
+- **[`ZeroCopy_RAM_Processor.exe`](https://github.com/AlishbaIqbal123/ZeroCopy-SharedMemory-Studio/raw/main/dist/ZeroCopy_RAM_Processor/ZeroCopy_RAM_Processor.exe)** — Direct download for the Desktop GUI (double-click to run, no terminal window).
+- **[`ZeroCopy_Benchmark_CLI.exe`](https://github.com/AlishbaIqbal123/ZeroCopy-SharedMemory-Studio/raw/main/dist/ZeroCopy_RAM_Processor/ZeroCopy_Benchmark_CLI.exe)** — Direct download for the optional command-line benchmark runner.
+- **[`README.txt`](dist/ZeroCopy_RAM_Processor/README.txt)** — Quick-start instructions for running the portable executables on any Windows 10/11 PC.
 
 To rebuild both executables from source at any time:
 ```powershell
@@ -127,8 +135,8 @@ python tools/build_exe.py
 
 ```powershell
 # 1. Clone the repository and enter the project folder
-git clone <your-public-repo-url>
-cd ZeroCopy_RAM_Processor
+git clone https://github.com/AlishbaIqbal123/ZeroCopy-SharedMemory-Studio.git
+cd ZeroCopy-SharedMemory-Studio
 
 # 2. (Optional) Create & activate a virtual environment
 python -m venv .venv
